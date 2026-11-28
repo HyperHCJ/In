@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Health Coverage Guide</title>
+  <meta name="description" content="Learn about health insurance basics and questions to consider when comparing coverage.">
+
+  <style>
+    :root {
+      --navy: #17324d;
+      --blue: #1769aa;
+      --pale: #f1f7fb;
+      --ink: #23313d;
+      --muted: #5d6b76;
+      --line: #dce5eb;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    a { color: var(--blue); }
+
+    .wrap {
+      width: min(1080px, 92%);
+      margin: auto;
+    }
+
+    header {
+      padding: 18px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand {
+      color: var(--navy);
+      font-size: 1.1rem;
+      font-weight: 750;
+    }
+
+    .hero {
+      background: var(--pale);
+      padding: 56px 0;
+    }
+
+    .hero h1 {
+      max-width: 700px;
+      margin: 0 0 14px;
+      color: var(--navy);
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      line-height: 1.12;
+    }
+
+    .hero p {
+      max-width: 680px;
+      color: var(--muted);
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 12px 18px;
+      border-radius: 7px;
+      background: var(--blue);
+      color: white;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    main { padding: 32px 0 56px; }
+
+    .ad-slot {
+      display: grid;
+      place-items: center;
+      min-height: 110px;
+      margin: 24px 0;
+      padding: 16px;
+      border: 1px dashed #9eabb4;
+      background: #fafcfd;
+      color: #687680;
+      text-align: center;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+    }
+
+    h2, h3 {
+      color: var(--navy);
+      line-height: 1.25;
+    }
+
+    section { margin: 38px 0; }
+
+    .note {
+      color: var(--muted);
+      font-size: .92rem;
+    }
+
+    footer {
+      padding: 26px 0;
+      background: #f5f7f8;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    footer a { margin-right: 14px; }
+
+    @media (max-width: 700px) {
+      .grid { grid-template-columns: 1fr; }
+      .hero { padding: 40px 0; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">Health Coverage Guide</div>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="wrap">
+      <h1>Understand your health coverage options</h1>
+      <p>
+        Learn about common health insurance terms and plan features.
+        Use this guide to prepare questions and compare information from official sources.
+      </p>
+      <a class="button" href="#basics">Explore the basics</a>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <!-- Replace this placeholder with an ad unit from your approved AdSense account. -->
+    <div class="ad-slot" aria-label="Advertisement">Advertisement</div>
+
+    <section id="basics">
+      <h2>Start with the basics</h2>
+      <p>
+        Health plans can differ in monthly premiums, deductibles, covered services, and
+        which doctors or facilities are in-network. Review the specific plan documents
+        before enrolling.
+      </p>
+
+      <div class="grid">
+        <article class="card">
+          <h3>Premium</h3>
+          <p>
+            The amount you pay regularly to keep a plan active. It is separate from
+            many costs you may pay when receiving care.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Deductible</h3>
+          <p>
+            The amount you may have to pay for covered services before your plan starts
+            sharing certain costs.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Provider network</h3>
+          <p>
+            The doctors, clinics, hospitals, and other providers contracted with a plan.
+            Check whether your providers participate.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <div class="ad-slot" aria-label="Advertisement">Advertisement</div>
+
+    <section>
+      <h2>Questions to ask when comparing plans</h2>
+      <ul>
+        <li>Are my current doctors and nearby hospitals in the plan’s network?</li>
+        <li>What services are covered, and are there coverage limits or exclusions?</li>
+        <li>What are the premium, deductible, copayments, and coinsurance?</li>
+        <li>Do I need a referral or prior approval for particular services?</li>
+        <li>Where can I find the plan’s official summary of benefits and coverage?</li>
+      </ul>
+      <p class="note">
+        Plan features, eligibility, enrollment periods, and protections vary by location
+        and plan. Check official resources and the insurer’s documents.
+      </p>
+    </section>
+
+    <section>
+      <h2>About this guide</h2>
+      <p>
+        This website provides general educational information. It is not an insurance
+        company, government agency, or licensed insurance adviser. It does not provide
+        quotes, determine eligibility, or recommend a particular plan.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+        <a href="/privacy.html">Privacy</a>
+        <a href="/disclaimer.html">Disclaimer</a>
+      </p>
+      <p>© 2026 Health Coverage Guide</p>
+    </div>
+  </footer>
+</body>
+</html>
